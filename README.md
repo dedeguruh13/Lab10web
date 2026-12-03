@@ -2,7 +2,7 @@
 
 **Nama:** Guruh Khaerullah Kusvhi  
 **NIM:** 312310630  
-**Kelas:** I231C — Teknik Informatika, Universitas Pelita Bangsa  
+**Kelas:** I251DC — Teknik Informatika, Universitas Pelita Bangsa  
 **Mata Kuliah:** Pemrograman Web — Praktikum 10
 
 ---
